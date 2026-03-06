@@ -44,3 +44,4 @@ switch (gun)
         Console.WriteLine("30");
         break;
 }
+//ss
